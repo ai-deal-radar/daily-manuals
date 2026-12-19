@@ -189,7 +189,7 @@
 
 ## 🛠️ 开源免费小工具
 
-- 🚀 **[muse-pool-hub](https://github.com/ai-deal-radar/muse-pool-hub)** — Meta Muse 分享码一键提交免费小工具（18 个公开互助站聚合，免登录无广告）
+- 🚀 **[muse-pool-hub](https://github.com/ai-deal-radar/muse-pool-hub)** — Meta Muse 分享码一键提交免费小工具（19 个公开互助站聚合，免登录无广告）
 
 ---
 
