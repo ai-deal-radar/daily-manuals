@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "archived": [
+    {
+      "id": "packet_ai_token_factory",
+      "brand": "Packet AI",
+      "title": "Token Factory 开放权重接口免绑卡限免（短信验证即用，12.16 起计费）",
+      "tier": "A 级 · 临期快讯",
+      "benefit": "$0 / Token（兼容 OpenAI SDK，新老号免绑卡）",
+      "deadline": "2026-12-15",
+      "deadline_label": "2026-12-16 起按量收费（官方未标具体时区，建议提前停用）",
+      "verify_level": "官网规则已核（2026-12-14 核对 Packet AI 活动页）",
+      "official_url": "https://packet.ai/token-factory-free",
+      "manual_path": "manuals/2026-12-14.md",
+      "episode_date": "2026-12-14",
+      "priority": 87,
+      "featured_org": false,
+      "who_cannot": "需手机短信验证创建 API 密钥；2026-12-16 起按 token 分别计费且官方未写具体时区，测试后请提前停用防扣费",
+      "retired_at": "2026-12-19"
+    },
+    {
+      "id": "vercel_muse_free",
+      "brand": "Vercel × Meta",
+      "title": "Vercel AI Gateway 限时免费体验 Meta Muse Ember 1.1（含 2026-12-15 全天，未标时区）",
+      "tier": "A 级 · 临期快讯",
+      "benefit": "$0 限时免费调用（网页 Playground / API）",
+      "deadline": "2026-12-15",
+      "deadline_label": "含 2026-12-15 全天（未标时区，到期自动收费）",
+      "verify_level": "官网规则已核（2026-12-14 核对 Vercel Changelog）",
+      "official_url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+      "manual_path": "manuals/2026-12-14.md",
+      "episode_date": "2026-12-14",
+      "priority": 88,
+      "featured_org": false,
+      "who_cannot": "境外开发平台；官方未标具体时区，限免结束后继续调用将自动按标准费率计费，请务必在 2026-12-15 结束前切走模型或检查 Spend Limit",
+      "retired_at": "2026-12-19"
+    },
+    {
+      "id": "coze_trae_120",
+      "brand": "字节扣子 / TRAE Lite",
+      "title": "个人免费版每日登录领 120 积分",
+      "tier": "A 级 · 大众可领",
+      "benefit": "每日登录领 120 积分",
+      "deadline": "2026-12-15",
+      "deadline_label": "2026-12-15 24:00（北京时间）",
+      "verify_level": "官网规则已核（2026-12-13 核对官方升级公告）",
+      "official_url": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
+      "manual_path": "manuals/2026-12-12.md",
+      "episode_date": "2026-12-12",
+      "priority": 80,
+      "featured_org": false,
+      "who_cannot": "每账号每日限领 1 次，赠送积分有有效期，注意在个人中心核对过期日",
+      "retired_at": "2026-12-19"
+    }
+  ]
+}
