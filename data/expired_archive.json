@@ -51,6 +51,23 @@
       "featured_org": false,
       "who_cannot": "每账号每日限领 1 次，赠送积分有有效期，注意在个人中心核对过期日",
       "retired_at": "2026-12-19"
+    },
+    {
+      "id": "trae_agent_team_1220",
+      "brand": "字节 TRAE 中国版",
+      "title": "已有会员限时免费体验 Agent Team 多智能体协作",
+      "tier": "A 级 · 临期快讯",
+      "benefit": "会员限时免费体验",
+      "deadline": "2026-12-20",
+      "deadline_label": "2026-12-20 24:00（北京时间）",
+      "verify_level": "官网规则已核（2026-12-18 核对官方论坛公告）",
+      "official_url": "https://forum.trae.cn/t/topic/612674",
+      "manual_path": "manuals/2026-12-18.md",
+      "episode_date": "2026-12-18",
+      "priority": 93,
+      "featured_org": false,
+      "who_cannot": "面向已有会员顺手体验，非会员无需为了短期体验专门付费开通",
+      "retired_at": "2026-12-21"
     }
   ]
 }

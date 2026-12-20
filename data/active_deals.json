@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-21",
   "timezone": "北京时间（UTC+8）",
   "deals": [
     {
@@ -306,22 +306,6 @@
       "priority": 94,
       "featured_org": false,
       "who_cannot": "需升至最新版豆包电脑版或豆包工作电脑版，在任务列表领取；手机端旧版本可能看不到入口"
-    },
-    {
-      "id": "trae_agent_team_1220",
-      "brand": "字节 TRAE 中国版",
-      "title": "已有会员限时免费体验 Agent Team 多智能体协作",
-      "tier": "A 级 · 临期快讯",
-      "benefit": "会员限时免费体验",
-      "deadline": "2026-12-20",
-      "deadline_label": "2026-12-20 24:00（北京时间）",
-      "verify_level": "官网规则已核（2026-12-18 核对官方论坛公告）",
-      "official_url": "https://forum.trae.cn/t/topic/612674",
-      "manual_path": "manuals/2026-12-18.md",
-      "episode_date": "2026-12-18",
-      "priority": 93,
-      "featured_org": false,
-      "who_cannot": "面向已有会员顺手体验，非会员无需为了短期体验专门付费开通"
     },
     {
       "id": "qoder_ultimate_1221",
