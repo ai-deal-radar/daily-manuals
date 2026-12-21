@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "timezone": "北京时间（UTC+8）",
   "deals": [
     {
@@ -386,22 +386,6 @@
       "priority": 94,
       "featured_org": false,
       "who_cannot": "需升至最新版豆包电脑版或豆包工作电脑版，在任务列表领取；手机端旧版本可能看不到入口"
-    },
-    {
-      "id": "qoder_ultimate_1221",
-      "brand": "阿里 Qoder 国际版",
-      "title": "会员 Ultimate 档位每日免费额度（超额 0.8 折起）",
-      "tier": "A 级 · 临期快讯",
-      "benefit": "余额归零也能用当日免费额度",
-      "deadline": "2026-12-21",
-      "deadline_label": "2026-12-21 24:00（北京时间）",
-      "verify_level": "官网规则已核（2026-12-18 核对官方规则页）",
-      "official_url": "https://docs.qoder.com/zh/events/ultimatefreedec",
-      "manual_path": "manuals/2026-12-18.md",
-      "episode_date": "2026-12-18",
-      "priority": 92,
-      "featured_org": false,
-      "who_cannot": "仅限个人 Pro / Pro+ / Ultra 已有会员顺手使用，非会员不必为此专门付费"
     },
     {
       "id": "google_vids_25",
