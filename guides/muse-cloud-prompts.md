@@ -1,7 +1,7 @@
 # ⚡ Meta Muse 免费云电脑 · 实测中文 Prompt 模板库（2026-12-13）
 
 > **对应视频**：`2026-12-13`《领完 Meta Muse 别只当聊天框！实测 3 个最值钱隐藏王炸》/《手机电脑全关了，Meta 送的免费云电脑还在替我打工》  
-> **官方入口**：[muse.ai](https://muse.ai/) ｜ **配套开源小工具**：[muse-pool-hub（18 池一键投递）](https://muse-pool-hub.muse-pool-web.workers.dev)
+> **官方入口**：[muse.ai](https://muse.ai/) ｜ **配套免费工具（已升级至雷达导航）**：[雷达导航 · Meta Muse 26 池一键投递](https://ldnav.xyz/muse)（主站：[ldnav.xyz](https://ldnav.xyz)）
 
 ---
 
@@ -38,4 +38,4 @@
 1. **把免费额度留给云电脑重活**：日常简单问答、改文案用国内免费模型（豆包、千问、WorkBuddy）；Meta Muse 的额度专留给「搭应用 / 跑云端定时任务 / 装官方 Chrome 侧边栏接管网页干活」。
 2. **顺手关闭默认模型训练**：进入右上角 **「设置（Settings）→ 数据控制（Data Controls）」**，把默认开启的「用于改进模型 / 模型训练」开关关掉，保护你的工作资料与隐私。
 3. **关于额度边界**：310 亿为邀请互助叠加上限（基础免费额度＋每成功互助 1 次双方各增 10 亿），且部分地区/新号注册时可能触发绑卡核验，具体规则与有效期以账号后台实时展示为准。
-4. **想快速互助叠额度**：可使用我们开源的无广告免费聚合页 👉 [muse-pool-hub](https://muse-pool-hub.muse-pool-web.workers.dev)（源码见 [GitHub 仓库](https://github.com/ai-deal-radar/muse-pool-hub)）。
+4. **想快速互助叠额度**：请直接使用全新升级的无广告免费聚合页 👉 **[雷达导航 · Meta Muse 26 池（ldnav.xyz/muse）](https://ldnav.xyz/muse)**（11 个免验证直投 ＋ 15 个原站引导补交；更多工具见主站 [ldnav.xyz](https://ldnav.xyz)，旧版 `muse-pool-hub` 网页已停止维护）。
