@@ -85,6 +85,23 @@
       "featured_org": false,
       "who_cannot": "仅限个人 Pro / Pro+ / Ultra 已有会员顺手使用，非会员不必为此专门付费",
       "retired_at": "2026-12-22"
+    },
+    {
+      "id": "openai_gpt63_astra_arena",
+      "brand": "OpenAI",
+      "title": "顶配 GPT-6.3 Astra · 大模型测评站 Arena 限时免费聊（不绑卡）",
+      "tier": "S 级 · 限时体验",
+      "benefit": "$0 限时免费直聊 GPT-6.3 Astra（免绑卡）",
+      "deadline": "2026-12-22",
+      "deadline_label": "2026-12-22 02:00（北京时间）",
+      "verify_level": "官网页面已核（2026-12-21 实核 Arena 官网）",
+      "official_url": "https://arena.ai/",
+      "manual_path": "manuals/2026-12-21.md",
+      "episode_date": "2026-12-21",
+      "priority": 102,
+      "featured_org": true,
+      "who_cannot": "需海外网络访问；免费窗口至 2026-12-22 02:00（北京时间）结束，过期即停",
+      "retired_at": "2026-12-23"
     }
   ]
 }
